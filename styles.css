@@ -1,0 +1,185 @@
+/* ===== Base Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8fdf7;
+    color: #2d2d2d;
+    line-height: 1.6;
+    padding-bottom: 4rem;
+}
+
+/* ===== Header ===== */
+header {
+    background-color: #245c34;
+    color: white;
+    padding: 1rem 1.5rem;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.4rem 0.8rem;
+    transition: background 0.3s;
+    border-radius: 4px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #1b3f29;
+}
+
+/* ===== Main Sections ===== */
+main {
+    padding: 2rem 1.5rem;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.hero {
+    background: linear-gradient(to right, #d3ecd1, #f1fdf1);
+    padding: 2rem 1.5rem;
+    text-align: center;
+    border-radius: 6px;
+    margin-bottom: 2rem;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    color: #245c34;
+    margin-bottom: 0.5rem;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    color: #333;
+}
+
+.image-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+.image-grid img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* ===== Content ===== */
+.content h3 {
+    margin: 2rem 0 1rem;
+    color: #245c34;
+}
+
+.content ul {
+    margin-left: 1rem;
+    padding-left: 1rem;
+    list-style: disc;
+}
+
+.content ul li {
+    margin-bottom: 1rem;
+}
+
+/* ===== Callout Section ===== */
+.callout {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background-color: #e6f4e6;
+    border-left: 6px solid #38a169;
+    border-radius: 4px;
+}
+
+.callout h3 {
+    margin-bottom: 0.5rem;
+    color: #245c34;
+}
+
+.callout p {
+    margin: 0;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #1e3a25;
+    color: white;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    margin-top: 3rem;
+}
+
+footer a {
+    color: #b9fbc0;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer p {
+    margin: 0.5rem 0;
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+/* ===== Buttons ===== */
+.button {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.75rem 1.2rem;
+    background-color: #38a169;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #2f855a;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h2 {
+        font-size: 1.4rem;
+    }
+
+    .image-grid {
+        flex-direction: column;
+    }
+}
